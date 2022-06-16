@@ -5,3 +5,5 @@
 지성 https://github.com/Danji-ya/JS_toy-project-baseball
 <br>
 진원 https://github.com/Jin1won/typescript-baseball-precourse
+<br>
+지영 https://github.com/tjwdud/javascript-baseball-precourse
